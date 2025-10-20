@@ -1,0 +1,5 @@
+{
+  "name": "Studio do Serralheiro",
+  "description": "Uma plataforma para serralheiros visualizarem catálogos em PDF, descobrirem novas ferramentas e interagirem. Inclui um painel de administração para gerenciamento de conteúdo.",
+  "requestFramePermissions": []
+}
